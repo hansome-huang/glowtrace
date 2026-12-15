@@ -4,7 +4,7 @@
 日出 / 日落火烧云（霞光）预报工具：成霞概率、拍摄指数、最佳时段与方位、未来 8 日展望，帮助摄影爱好者判断「今天值不值得出门蹲守」。
 
 
-- **Windows 版**：2026.12.14.37，`Glowtrace-Setup-2026.12.14.37.exe`（主下载：夸克网盘 https://pan.quark.cn/s/85c5136fd7eb?pwd=wpRH ，提取码 wpRH）
+- **Windows 版**：2026.12.14.37，`Glowtrace-Setup-2026.12.14.37.exe`（主下载：夸克网盘 https://pan.quark.cn/s/c2db86fdf7d2?pwd=sggv ，提取码 sggv）
 - **Android 版**：筹备中
 - 免费使用，无广告、无订阅、无账号；如对你有帮助，可自愿支持：https://ifdian.net/a/glowtrace
 - 本仓库与 Releases 只放说明、更新日志与校验值，安装包统一通过网盘分发，不在 GitHub Releases 中提供安装包下载。
@@ -13,7 +13,7 @@
 ## 安装说明
 
 
-- Windows：从夸克网盘下载安装包（https://pan.quark.cn/s/85c5136fd7eb?pwd=wpRH ，提取码 wpRH），运行安装包。首次启动会先展示隐私政策与用户协议，同意后进入。当前为自签名证书，Windows SmartScreen 可能提示「未知发布者」，确认文件 SHA256 与下方一致后再继续。
+- Windows：从夸克网盘下载安装包（https://pan.quark.cn/s/c2db86fdf7d2?pwd=sggv ，提取码 sggv），运行安装包。首次启动会先展示隐私政策与用户协议，同意后进入。当前为自签名证书，Windows SmartScreen 可能提示「未知发布者」，确认文件 SHA256 与下方一致后再继续。
 - 校验完整性：对照下方 SHA256 核对下载文件哈希。
 
 
